@@ -290,7 +290,7 @@
                       "fw": 500,
                       "size": "sm",
                       "w": {
-                        "base": "auto",
+                        "base": "100%",
                         "md": "auto"
                       },
                       "style": {
