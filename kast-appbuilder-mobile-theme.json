@@ -38,6 +38,40 @@
       "defaultFontWeightBold": "700"
     },
     "components": {
+      "Burger": {
+        "defaultProps": {
+          "children": "Bewerken",
+          "aria-label": "Bewerk je kast",
+          "title": "Bewerken"
+        },
+        "styles": {
+          "root": {
+            "display": "flex",
+            "alignItems": "center",
+            "justifyContent": "center",
+            "gap": "0.5rem",
+            "width": "auto",
+            "minWidth": "7rem",
+            "height": "2.75rem",
+            "padding": "0.5rem",
+            "flexShrink": 0,
+            "fontSize": "0.875rem",
+            "fontWeight": 500,
+            "color": "#2b2b2b"
+          },
+          "burger": {
+            "--burger-color": "transparent",
+            "backgroundColor": "transparent",
+            "backgroundImage": "url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2220%22%20height%3D%2220%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%232b2b2b%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m16%203%205%205M4%2020l4-1L21%206a2.1%202.1%200%200%200-3-3L5%2016l-1%204Z%22%2F%3E%3Cpath%20d%3D%22m5%2016%203%203%22%2F%3E%3C%2Fsvg%3E\")",
+            "backgroundRepeat": "no-repeat",
+            "backgroundPosition": "center",
+            "backgroundSize": "20px 20px",
+            "width": "20px",
+            "height": "20px",
+            "flexShrink": 0
+          }
+        }
+      },
       "AppBuilderTemplateSelector": {
         "defaultProps": {
           "template": "appshell"
