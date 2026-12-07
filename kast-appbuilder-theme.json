@@ -667,8 +667,14 @@
               "md": "auto"
             },
             "style": {
-              "zIndex": 10000
-            }
+              "zIndex": 10000,
+              "backgroundColor": "transparent",
+              "border": "none",
+              "boxShadow": "none"
+            },
+            "bg": "transparent",
+            "withBorder": false,
+            "shadow": "none"
           },
           "anchorStackProps": {
             "style": {
