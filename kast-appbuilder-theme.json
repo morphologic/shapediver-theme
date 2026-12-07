@@ -43,9 +43,7 @@
     "components": {
       "Burger": {
         "defaultProps": {
-          "children": "Bewerken",
-          "aria-label": "Bewerk je kast",
-          "title": "Bewerken"
+          "aria-label": "Bewerk je kast"
         },
         "styles": {
           "root": {
@@ -53,8 +51,8 @@
             "alignItems": "center",
             "justifyContent": "center",
             "gap": "0.5rem",
-            "width": "auto",
-            "minWidth": "7rem",
+            "width": "2.75rem",
+            "minWidth": "2.75rem",
             "height": "2.75rem",
             "padding": "0.5rem",
             "flexShrink": 0,
