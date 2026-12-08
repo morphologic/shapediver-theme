@@ -279,7 +279,11 @@
                       },
                       "bg": "#f0f0f0",
                       "px": 8,
-                      "py": 8
+                      "py": 8,
+                      "mih": {
+                        "base": "10rem",
+                        "md": 0
+                      }
                     }
                   },
                   "AppBuilderFormWidgetComponent": {
@@ -715,7 +719,12 @@
             },
             "main": {
               "gridAutoRows": 0,
-              "gridAutoColumns": 0
+              "gridAutoColumns": 0,
+              "paddingBottom": "clamp(0px, calc((62rem - 100vw) * 1000), 10rem)",
+              "height": "100dvh",
+              "minHeight": "100dvh",
+              "maxHeight": "100dvh",
+              "boxSizing": "border-box"
             }
           }
         }
@@ -770,7 +779,7 @@
           "style": {
             "position": "absolute",
             "inset": 0,
-            "bottom": "clamp(0px, calc((62rem - 100vw) * 1000), 172px)",
+            "bottom": 0,
             "pointerEvents": "none",
             "zIndex": 5
           }
