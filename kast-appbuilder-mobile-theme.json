@@ -51,14 +51,19 @@
             "gap": "0.5rem",
             "width": "auto",
             "minWidth": "7rem",
-            "height": "2.5rem",
+            "height": "40px",
             "padding": "0.5rem 1rem",
             "flexShrink": 0,
             "fontSize": "0.875rem",
             "fontWeight": 500,
             "color": "#ffffff",
             "backgroundColor": "#2b2b2b",
-            "borderRadius": "999px"
+            "borderRadius": "999px",
+            "position": "fixed",
+            "top": "6px",
+            "right": "8px",
+            "zIndex": 10001,
+            "boxSizing": "border-box"
           },
           "burger": {
             "--burger-color": "transparent",
@@ -87,7 +92,7 @@
             "backgroundColor": "transparent",
             "border": "1px solid #d9d9d9",
             "color": "#2b2b2b",
-            "height": "2.5rem",
+            "height": "40px",
             "paddingInline": "1rem"
           }
         }
@@ -100,7 +105,7 @@
       "AppBuilderAppShellTemplatePage": {
         "defaultProps": {
           "headerHeight": {
-            "base": "4.75rem",
+            "base": "3.25rem",
             "md": "4rem"
           },
           "navbarBreakpoint": "md",
@@ -116,7 +121,7 @@
           },
           "rightColumns": 1,
           "bottomRows": {
-            "base": 6,
+            "base": 0,
             "md": 2,
             "lg": 1
           },
@@ -240,7 +245,9 @@
                         "alignItems": "center",
                         "alignContent": "center",
                         "flexWrap": "wrap",
-                        "gap": "12px"
+                        "gap": "12px",
+                        "padding": "8px",
+                        "zIndex": 1
                       },
                       "styles": {
                         "root": {
@@ -252,10 +259,27 @@
                           "alignItems": "center",
                           "alignContent": "center",
                           "flexWrap": "wrap",
-                          "gap": "12px"
+                          "gap": "12px",
+                          "padding": "8px",
+                          "zIndex": 1
                         }
                       },
-                      "display": "flex"
+                      "display": "flex",
+                      "pos": {
+                        "base": "fixed",
+                        "md": "relative"
+                      },
+                      "bottom": {
+                        "base": 0,
+                        "md": "auto"
+                      },
+                      "left": {
+                        "base": 0,
+                        "md": "auto"
+                      },
+                      "bg": "#f0f0f0",
+                      "px": 8,
+                      "py": 8
                     }
                   },
                   "AppBuilderFormWidgetComponent": {
@@ -279,7 +303,7 @@
                         "px": 0,
                         "py": 0,
                         "w": {
-                          "base": "calc(100vw - 0.75rem)",
+                          "base": "calc(100vw - 1rem)",
                           "md": "36rem"
                         }
                       },
@@ -345,12 +369,12 @@
                         "md": "auto"
                       },
                       "style": {
-                        "--button-bg": "var(--mantine-color-kastNeutral-filled)",
+                        "--button-bg": "#2b2b2b",
                         "--button-bd": "calc(0.0625rem * var(--mantine-scale)) solid transparent",
                         "--button-color": "#ffffff",
-                        "--button-hover": "var(--mantine-color-kastNeutral-filled-hover)",
+                        "--button-hover": "#3d3d3d",
                         "border": "calc(0.0625rem * var(--mantine-scale)) solid transparent",
-                        "backgroundColor": "var(--mantine-color-kastNeutral-filled)",
+                        "backgroundColor": "#2b2b2b",
                         "color": "#ffffff",
                         "height": "2.5rem",
                         "maxWidth": "100%",
@@ -363,8 +387,10 @@
                         "variant": "default",
                         "style": {
                           "border": "calc(0.0625rem * var(--mantine-scale)) solid transparent",
-                          "backgroundColor": "var(--mantine-color-kastNeutral-filled)",
-                          "color": "#ffffff"
+                          "backgroundColor": "#2b2b2b",
+                          "color": "#ffffff",
+                          "--button-bg": "#2b2b2b",
+                          "--button-hover": "#3d3d3d"
                         }
                       }
                     }
@@ -686,10 +712,73 @@
               "gridTemplateRows": "0 minmax(0, 1fr)",
               "overflowX": "hidden",
               "overflowY": "auto"
+            },
+            "main": {
+              "gridAutoRows": 0,
+              "gridAutoColumns": 0
             }
           }
         }
+      },
+      "ViewportAnchor2d": {
+        "defaultProps": {
+          "mobileBreakpoint": "anchorAlways",
+          "anchorPaperProps": {
+            "pos": {
+              "base": "fixed",
+              "md": "relative"
+            },
+            "top": {
+              "base": "6px",
+              "md": "auto"
+            },
+            "right": {
+              "base": "auto",
+              "md": "auto"
+            },
+            "bottom": {
+              "base": "auto",
+              "md": "auto"
+            },
+            "left": {
+              "base": "8px",
+              "md": "auto"
+            },
+            "style": {
+              "zIndex": 10000,
+              "backgroundColor": "transparent",
+              "border": "none",
+              "boxShadow": "none"
+            },
+            "bg": "transparent",
+            "withBorder": false,
+            "shadow": "none",
+            "p": 0,
+            "px": 0,
+            "py": 0
+          },
+          "anchorStackProps": {
+            "style": {
+              "position": "relative",
+              "zIndex": 20
+            }
+          }
+        }
+      },
+      "AppBuilderToolbarLayer": {
+        "defaultProps": {
+          "style": {
+            "position": "absolute",
+            "inset": 0,
+            "bottom": "clamp(0px, calc((62rem - 100vw) * 1000), 172px)",
+            "pointerEvents": "none",
+            "zIndex": 5
+          }
+        }
       }
+    },
+    "breakpoints": {
+      "anchorAlways": "0em"
     }
   }
 }
